@@ -1,0 +1,31 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+# Environment
+.env
+
+# Vector / DB storage
+Storage/
+graph_db
+vector_db
+.chroma/
+chromadb/
+
+# Data (generated)
+data/
+*.csv
+*.json
+
+# Node (if any)
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
+data/unstructured/
+data/structured/
+data/web_cache/
